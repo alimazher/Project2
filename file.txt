@@ -1,5 +1,10 @@
 This is the first line of my repo
 This is the second line of my repo
+<<<<<<< HEAD
 This is the third line of my repo
 This is the fourth line of my repo
 This is the fifth line of my repo
+=======
+This is the first line of branch1commit2
+This is the second line of branch1commit2
+>>>>>>> branch1commit2
